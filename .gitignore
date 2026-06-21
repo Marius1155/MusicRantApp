@@ -1,0 +1,39 @@
+*.iml
+.kotlin
+.gradle
+**/build/
+xcuserdata
+!src/**/build/
+local.properties
+.idea
+.DS_Store
+captures
+.externalNativeBuild
+.cxx
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+!*.xcodeproj/project.xcworkspace/
+!*.xcworkspace/contents.xcworkspacedata
+**/xcshareddata/WorkspaceSettings.xcsettings
+node_modules/
+
+# Claude / local tooling
+.claude/
+CLAUDE.md
+.mcp.json
+.kotlin/
+local.properties
+
+# Graphify Output & Configs
+.graphify/
+graphify-out/
+.graphify_*.json
+.graphify_python
+.graphifyignore
+
+# Code-Review-Graph (often paired with Graphify)
+.code-review-graph/
+.code-review-graphignore
+graph.json
+graph.db
