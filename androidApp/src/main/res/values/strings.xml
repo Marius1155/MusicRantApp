@@ -1,3 +1,5 @@
 <resources>
-    <string name="app_name">MusicRantApp</string>
+    <string name="app_name">MusicRANT</string>
+    <string name="default_notification_channel_id">musicrant_default</string>
+    <string name="default_notification_channel_name">General</string>
 </resources>

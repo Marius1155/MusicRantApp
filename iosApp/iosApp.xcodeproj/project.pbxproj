@@ -6,6 +6,14 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		3D6FC6A82FF840D000A8FDD7 /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = 3D6FC6A72FF840D000A8FDD7 /* FirebaseMessaging */; };
+		3DAD00032FF900A000A8FDD7 /* GoogleMobileAds in Frameworks */ = {isa = PBXBuildFile; productRef = 3DAD00022FF900A000A8FDD7 /* GoogleMobileAds */; };
+		3DAD00062FF900A000A8FDD7 /* GoogleUserMessagingPlatform in Frameworks */ = {isa = PBXBuildFile; productRef = 3DAD00052FF900A000A8FDD7 /* GoogleUserMessagingPlatform */; };
+		3DD654DC2FE82A0100CF1E3C /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = 3DD654DB2FE82A0100CF1E3C /* GoogleSignIn */; };
+		3DD654DE2FE82A0100CF1E3C /* GoogleSignInSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 3DD654DD2FE82A0100CF1E3C /* GoogleSignInSwift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		5C13FCCAE5CD6D2D71228009 /* MusicRantApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MusicRantApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -21,17 +29,17 @@
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		1AB40265A105279EC541890B /* Configuration */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Configuration;
+			sourceTree = "<group>";
+		};
 		BC81B427ECA4261989F71CED /* iosApp */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
 				91A251D122BB97FADA970424 /* Exceptions for "iosApp" folder in "iosApp" target */,
 			);
 			path = iosApp;
-			sourceTree = "<group>";
-		};
-		1AB40265A105279EC541890B /* Configuration */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = Configuration;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -41,12 +49,25 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3D6FC6A82FF840D000A8FDD7 /* FirebaseMessaging in Frameworks */,
+				3DAD00032FF900A000A8FDD7 /* GoogleMobileAds in Frameworks */,
+				3DAD00062FF900A000A8FDD7 /* GoogleUserMessagingPlatform in Frameworks */,
+				3DD654DC2FE82A0100CF1E3C /* GoogleSignIn in Frameworks */,
+				3DD654DE2FE82A0100CF1E3C /* GoogleSignInSwift in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		78F6C86E776167AB12B8CD51 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5C13FCCAE5CD6D2D71228009 /* MusicRantApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
 		D4D5EE31E53FB150983C0DEB = {
 			isa = PBXGroup;
 			children = (
@@ -54,14 +75,6 @@
 				BC81B427ECA4261989F71CED /* iosApp */,
 				78F6C86E776167AB12B8CD51 /* Products */,
 			);
-			sourceTree = "<group>";
-		};
-		78F6C86E776167AB12B8CD51 /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				5C13FCCAE5CD6D2D71228009 /* MusicRantApp.app */,
-			);
-			name = Products;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -85,6 +98,11 @@
 			);
 			name = iosApp;
 			packageProductDependencies = (
+				3DD654DB2FE82A0100CF1E3C /* GoogleSignIn */,
+				3DD654DD2FE82A0100CF1E3C /* GoogleSignInSwift */,
+				3D6FC6A72FF840D000A8FDD7 /* FirebaseMessaging */,
+				3DAD00022FF900A000A8FDD7 /* GoogleMobileAds */,
+				3DAD00052FF900A000A8FDD7 /* GoogleUserMessagingPlatform */,
 			);
 			productName = iosApp;
 			productReference = 5C13FCCAE5CD6D2D71228009 /* MusicRantApp.app */;
@@ -114,6 +132,12 @@
 			);
 			mainGroup = D4D5EE31E53FB150983C0DEB;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				3DD654DA2FE82A0100CF1E3C /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */,
+				3D6FC6A62FF840D000A8FDD7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				3DAD00012FF900A000A8FDD7 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */,
+				3DAD00042FF900A000A8FDD7 /* XCRemoteSwiftPackageReference "swift-package-manager-google-user-messaging-platform" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 78F6C86E776167AB12B8CD51 /* Products */;
 			projectDirPath = "";
@@ -167,6 +191,76 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
+		52BB7A9CE0EDB6B99E73B020 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = iosApp/iosApp.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_ASSET_PATHS = "\"iosApp/Preview Content\"";
+				DEVELOPMENT_TEAM = 8BA3H8C69Q;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = iosApp/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = MusicRANT;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Take a photo to send in a message, post, or use as a picture.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Record sound with the videos you take in the MusicRANT camera, for posts and messages.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Save photos and videos from MusicRANT to your library.";
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "Lets MusicRANT show you ads that are more relevant to you. Saying no still shows ads, just less personal ones. LOUD removes them.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.musicrant;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CD6BCD07E86CC0249C4EE2C1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = arm64;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = iosApp/iosApp.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_ASSET_PATHS = "\"iosApp/Preview Content\"";
+				DEVELOPMENT_TEAM = 8BA3H8C69Q;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = iosApp/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = MusicRANT;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Take a photo to send in a message, post, or use as a picture.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Record sound with the videos you take in the MusicRANT camera, for posts and messages.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Save photos and videos from MusicRANT to your library.";
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "Lets MusicRANT show you ads that are more relevant to you. Saying no still shows ads, just less personal ones. LOUD removes them.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.musicrant;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 		D73F5404210FC2286460042F /* Debug */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReferenceAnchor = 1AB40265A105279EC541890B /* Configuration */;
@@ -290,62 +384,6 @@
 			};
 			name = Release;
 		};
-		52BB7A9CE0EDB6B99E73B020 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ARCHS = arm64;
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_IDENTITY = "Apple Development";
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_ASSET_PATHS = "\"iosApp/Preview Content\"";
-				DEVELOPMENT_TEAM = "${TEAM_ID}";
-				ENABLE_PREVIEWS = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = iosApp/Info.plist;
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Debug;
-		};
-		CD6BCD07E86CC0249C4EE2C1 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ARCHS = arm64;
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CODE_SIGN_IDENTITY = "Apple Development";
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_ASSET_PATHS = "\"iosApp/Preview Content\"";
-				DEVELOPMENT_TEAM = "${TEAM_ID}";
-				ENABLE_PREVIEWS = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = iosApp/Info.plist;
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				LD_RUNPATH_SEARCH_PATHS = (
-					"$(inherited)",
-					"@executable_path/Frameworks",
-				);
-				SWIFT_EMIT_LOC_STRINGS = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Release;
-		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -368,6 +406,69 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		3D6FC6A62FF840D000A8FDD7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.15.0;
+			};
+		};
+		3DAD00012FF900A000A8FDD7 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googleads/swift-package-manager-google-mobile-ads.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 13.11.0;
+			};
+		};
+		3DAD00042FF900A000A8FDD7 /* XCRemoteSwiftPackageReference "swift-package-manager-google-user-messaging-platform" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googleads/swift-package-manager-google-user-messaging-platform.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 3.1.0;
+			};
+		};
+		3DD654DA2FE82A0100CF1E3C /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google/GoogleSignIn-iOS";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 9.2.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		3D6FC6A72FF840D000A8FDD7 /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3D6FC6A62FF840D000A8FDD7 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+		3DAD00022FF900A000A8FDD7 /* GoogleMobileAds */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3DAD00012FF900A000A8FDD7 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */;
+			productName = GoogleMobileAds;
+		};
+		3DAD00052FF900A000A8FDD7 /* GoogleUserMessagingPlatform */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3DAD00042FF900A000A8FDD7 /* XCRemoteSwiftPackageReference "swift-package-manager-google-user-messaging-platform" */;
+			productName = GoogleUserMessagingPlatform;
+		};
+		3DD654DB2FE82A0100CF1E3C /* GoogleSignIn */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3DD654DA2FE82A0100CF1E3C /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignIn;
+		};
+		3DD654DD2FE82A0100CF1E3C /* GoogleSignInSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3DD654DA2FE82A0100CF1E3C /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignInSwift;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 1767D03F1AE07C1A89B64353 /* Project object */;
 }

@@ -1,0 +1,17 @@
+# Security updates only (audit D5): `open-pull-requests-limit: 0` turns off routine version
+# bumps, while Dependabot security updates (enabled in repo Settings > Code security) still
+# open a PR when a package we use gets a published advisory.
+version: 2
+updates:
+  # gradle/libs.versions.toml (Android + shared Kotlin)
+  - package-ecosystem: gradle
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 0
+  # Swift packages resolved by the Xcode project
+  - package-ecosystem: swift
+    directory: /iosApp
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 0

@@ -1,38 +1,71 @@
+# Build output
 *.iml
-.kotlin
-.gradle
+.kotlin/
+.gradle/
 **/build/
-xcuserdata
 !src/**/build/
-local.properties
-.idea
-.DS_Store
 captures
 .externalNativeBuild
 .cxx
+node_modules/
+
+# IDEs / OS
+.idea/
+.vscode/
+.fleet/
+.DS_Store
+
+# Xcode
+xcuserdata/
 *.xcodeproj/*
 !*.xcodeproj/project.pbxproj
 !*.xcodeproj/xcshareddata/
 !*.xcodeproj/project.xcworkspace/
 !*.xcworkspace/contents.xcworkspacedata
 **/xcshareddata/WorkspaceSettings.xcsettings
-node_modules/
+DerivedData/
 
-# Claude / local tooling
-.claude/
-CLAUDE.md
-.mcp.json
-.kotlin/
+# Local config and secrets (local.properties holds sdk.dir and giphy.apiKey)
 local.properties
+keystore.properties
+secrets.properties
+.env
+.env.*
+*.jks
+*.keystore
+*.p8
+*.p12
+*.pem
+*.mobileprovision
+*.cer
 
-# Graphify Output & Configs
+# Firebase config (per-developer, keep out of the repo)
+google-services.json
+GoogleService-Info.plist
+
+# AI tooling / agent notes
+.claude/
+.claudecode/
+CLAUDE.md
+CLAUDE.local.md
+.claudeignore
+.mcp.json
+.mcp.*.json
+AGENTS.md
+GEMINI.md
+.cursor/
+.cursorrules
+.windsurfrules
+.opencode.json
+HANDOFF.md
+SESSION_HANDOFF.md
+
+# Graphify / code-review-graph
 .graphify/
 graphify-out/
 .graphify_*.json
 .graphify_python
 .graphifyignore
-
-# Code-Review-Graph (often paired with Graphify)
 .code-review-graph/
 .code-review-graphignore
 graph.json
